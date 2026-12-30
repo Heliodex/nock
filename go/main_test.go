@@ -15,14 +15,12 @@ var tests = []Test{
 		formula: "2",
 		err: "*a -> *a",
 	},
-
 	// distribution
 	{
 		subject: "[[1 2] [3 4]]",
 		formula: "[[0 3] [4 0 5]]",
 		output: "[[3 4] 3]",
 	},
-
 	// opcode 0
 	{
 		subject: "2",
@@ -84,7 +82,6 @@ var tests = []Test{
 		formula: "[0 [0 1]]",
 		err: "/a -> /a",
 	},
-
 	// opcode 1
 	{
 		subject: "0",
@@ -111,7 +108,6 @@ var tests = []Test{
 		formula: "[1 [7 8 9]]",
 		output: "[7 [8 9]]",
 	},
-
 	// opcode 2
 	{
 		subject: "77",
@@ -128,7 +124,6 @@ var tests = []Test{
 		formula: "[2 [0 2] [1 [0 1]]]",
 		output: "1",
 	},
-
 	// opcode 3
 	{
 		subject: "0",
@@ -150,7 +145,6 @@ var tests = []Test{
 		formula: "[3 0 4]",
 		output: "1",
 	},
-
 	// opcode 4
 	{
 		subject: "0",
@@ -182,7 +176,6 @@ var tests = []Test{
 		formula: "[4 [1 [5 5]]]",
 		err: "+[a b] -> +[a b]",
 	},
-
 	// opcode 5
 	{
 		subject: "77",
@@ -219,7 +212,6 @@ var tests = []Test{
 		formula: "[5 [0 5] [4 0 4]]",
 		output: "0",
 	},
-
 	// opcode 6
 	{
 		subject: "42",
@@ -246,7 +238,6 @@ var tests = []Test{
 		formula: "[6 [1 2] [1 232] [1 233]]",
 		err: "/[2 a] -> /[2 /[1 a]] -> /[2 a]",
 	},
-
 	// opcode 7
 	{
 		subject: "42",
@@ -268,7 +259,6 @@ var tests = []Test{
 		formula: "[7 [7 [7 [7 [4 0 1] [4 0 1]] 7 [4 0 1] [4 0 1]] [7 [7 [4 0 1] [4 0 1]] 7 [4 0 1] [4 0 1]]] 7 [7 [7 [4 0 1] [4 0 1]] 7 [4 0 1] [4 0 1]] 7 [7 [4 0 1] [4 0 1]] 7 [4 0 1] [4 0 1]]", // am I a genius or wat
 		output: "58",
 	},
-
 	// opcode 8
 	{
 		subject: "42",
@@ -280,7 +270,6 @@ var tests = []Test{
 		formula: "[8 [4 0 1] [4 0 3]]",
 		output: "43",
 	},
-
 	// other
 	{
 		subject: "42",
@@ -302,7 +291,6 @@ var tests = []Test{
 		formula: "[8 [1 0] [0 1]]",
 		output: "[0 42]",
 	},
-
 	// holy grail (decrement)
 	{
 		subject: "1",
@@ -316,14 +304,12 @@ var tests = []Test{
 		formula: "[8 [[1 [1 [6 [5 [0 13] [0 14]] [0 12] [9 2 [[0 2] [[4 [0 12]] [0 13]] [[4 [0 14]] [0 15]]]]]] [1 0] [0 1]] [1 0]] [8 [9 2 [0 2]] [9 2 [[0 4] [0 7] [0 5]]]]]",
 		output: "15",
 	},
-
 	// subtract
 	{
 		subject: "[8 7]",
 		formula: "[8 [1 0] [8 [1 [6 [5 [0 14] [0 15]] [0 6] [9 2 [0 2] [4 0 6] [0 14] [4 0 15]]]] [9 2 [0 1]]]]",
 		output: "1",
 	},
-
 	// "once you can add, you can multiply..."
 	{
 		subject: "[8 7]",
@@ -343,7 +329,6 @@ var tests = []Test{
 		formula: "[8 [1 0] [8 [1 [6 [5 [0 7] [0 6]] [1 0] [6 [5 [0 7] [4 0 6]] [1 1] [9 2 [[0 2] [4 4 0 6] [0 7]]]]]] [9 2 0 1]]]",
 		output: "0",
 	},
-
 	// THIS ONE IS WILD
 	{
 		subject: "4",

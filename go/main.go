@@ -141,7 +141,6 @@ func hax(n1, n2, n3 Noun) (Noun, error) {
 	}
 
 	n1a := *n1.Atom
-
 	// #[1 a b] -> a
 	if n1a == 1 {
 		// fmt.Println("-- #[1 a b] -> a")
@@ -187,7 +186,6 @@ func lus(n Noun) (Noun, error) {
 }
 
 // [a b c] -> [a [b c]]
-
 func stringcell(chars []byte) (Noun, error) {
 	var (
 		current []byte
@@ -416,7 +414,6 @@ func nock(s, f Noun) (Noun, error) {
 		}
 
 		return tis(r1, r2), nil
-
 	// macro time
 	case op == 6 && fc[1].Cell != nil && fc[1].Cell[1].Cell != nil:
 		// *[a 6 b c d] -> *[a *[[c d] 0 *[[2 3] 0 *[a 4 4 b]]]]
